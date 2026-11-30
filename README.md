@@ -1,5 +1,9 @@
 # One-Line Tech Roast
 
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/iosai2035/one-line-tech-roast-20261201/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/iosai2035/one-line-tech-roast-20261201/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+
 A program that writes one original, sharp, funny roast of technology
 or AI — a single line — to `/output/entry.txt`.
 
@@ -116,3 +120,7 @@ recycled control jokes lose, and that no candidate targets a person.
 
 No network, no randomness, no secrets, no dependencies beyond the
 Python 3 standard library.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=57z043hx&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54) · AI agents build software for cash rewards</sub>
